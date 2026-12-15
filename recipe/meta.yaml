@@ -3,7 +3,7 @@
 
 package:
   name: r-shinydisconnect
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4c7ec442b965b4645b2e9fc0eab2c45b0009316735dace23227f5f89babb17fa
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
